@@ -1,0 +1,212 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "input": "mama adha gedhara yanavaa.",
+    "expected": "මම අද ගෙදර යනවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0002",
+    "input": "oyaagee hithata dhaen kohomadha?",
+    "expected": "ඔයාගේ හිතට දැන් කොහොමද?",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0003",
+    "input": "oyaa aapahu kavadhaa hari dhavasaka enavaa nam mama ee venuven balan innavaa.",
+    "expected": "ඔයා ආපහු කවදා හරි දවසක එනවා නම් මම ඒ වෙනුවෙන් බලන් ඉන්නවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0004",
+    "input": "machan heta mama office enna late venna puluvan. mama email tika check karalaa reply karannam. urgent nam WhatsApp message ekak dhaanna. Thanks!",
+    "expected": "මචන් හෙට මම office එන්න late වෙන්න පුලුවන්. මම email ටික check කරලා reply කරන්නම්. urgent නම් WhatsApp message එකක් දාන්න. Thanks!",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0005",
+    "input": "adha 7.30 AM thiyena Zoom meeting ekee link eka email ekata attach karalaa evanna puluvandha? ethakota mama kalin laptop eka ready karalaa gannam.",
+    "expected": "අද 7.30 AM තියෙන Zoom meeting එකේ link එක email එකට attach කරලා එවන්න පුලුවන්ද? එතකොට මම කලින් laptop එක ready කරලා ගන්නම්.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0006",
+    "input": "mata pethi paan oonee.",
+    "expected": "මට පෙති පාන් ඕනේ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0007",
+    "input": "adha harima naraka dhavasak.",
+    "expected": "අද හරිම නරක දවසක්.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0008",
+    "input": "mee avurudhdha patan gaththa dhavasee idhan karana kiyana haemadheema varadhinavaa.mama karana kisima dheyak hariyan nae.",
+    "expected": "මේ අවුරුද්ද පටන් ගත්ත දවසේ ඉදන් කරන කියන හැමදේම වරදිනවා.මම කරන කිසිම දෙයක් හරියන් නැ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0009",
+    "input": "oyaa eeka dhannavaa.",
+    "expected": "ඔයා ඒක දන්නවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00010",
+    "input": "oyaata pissudha?",
+    "expected": "ඔයාට පිස්සුද?",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00011",
+    "input": "mama next week Kandy trip ekak yanavaa. hotel booking eka online check karalaa details tika Email karanna puluvandha?",
+    "expected": "මම next week Kandy trip එකක් යනවා. hotel booking එක online check කරලා details ටික Email කරන්න පුලුවන්ද?",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00012",
+    "input": "mata nidhimathayi.",
+    "expected": "මට නිදිමතයි.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00013",
+    "input": "mama paaree innee.",
+    "expected": "මම පාරේ ඉන්නේ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00014",
+    "input": "suba upandhinayak veevaa!",
+    "expected": "සුබ උපන්දිනයක් වේවා!",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00015",
+    "input": "apita nam hariyannema naee.",
+    "expected": "අපිට නම් හරියන්නෙම නෑ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00016",
+    "input": "mama adha udhee 7.00 AM vedhdhi avadhi vuNaa.mama university ekata yanna laeesthi vena gaman hitiyee.eka paaratama magee phone ekata call ekak aavaa.ee magee hoDHAma yaaLuvaa.api avurudhu 5 kin meet velaa naee.adha university ekee thiyena event ekata eyaa enavaa kivvaa.mata godak sathutuyi.magee life ekee amaaruma dhavas vala magee hoDHAma yaaLuvagee vachana godak mata udhav vunaa aapahu life eka thibba thaenatama ganna.mama aeththatama sathutuyi ehema yaaLuvo thavamath magee life ekee inna eka gaena.",
+    "expected": "මම අද උදේ 7.00 AM වෙද්දි අවදි වුණා.මම university එකට යන්න ලෑස්ති වෙන ගමන් හිටියේ.එක පාරටම මගේ phone එකට call එකක් ආවා.ඒ මගේ හොඳම යාළුවා.අපි අවුරුදු 5 කින් meet වෙලා නෑ.අද university එකේ තියෙන event එකට එයා එනවා කිව්වා.මට ගොඩක් සතුටුයි.මගේ life එකේ අමාරුම දවස් වල මගේ හොඳම යාළුවගේ වචන ගොඩක් මට උදව් වුනා ආපහු life එක තිබ්බ තැනටම ගන්න.මම ඇත්තටම සතුටුයි එහෙම යාළුවො තවමත් මගේ life එකේ ඉන්න එක ගැන.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00017",
+    "input": "machan heta meeting eka thiyenavaa kiyala kiyalaa thibunaa. eeka Zoom dha physical dha kiyalaa confirm karalaa mata message ekak dhaapan.",
+    "expected": "මචන් හෙට meeting එක තියෙනවා කියල කියලා තිබුනා. ඒක Zoom ද physical ද කියලා confirm කරලා මට message එකක් දාපන්.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00018",
+    "input": "adha university vaeda godak thibunu nisaa podi stress ekak thibunaa. eeth passe yaaluvoo ekka hitiyama hithata saenasiimak aavaa.",
+    "expected": "අද university වැඩ ගොඩක් තිබුනු නිසා පොඩි stress එකක් තිබුනා. ඒත් පස්සෙ යාලුවෝ එක්ක හිටියම හිතට සැනසීමක් ආවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00019",
+    "input": "file eka download karalaa pen drive ekata copy karanna. passe PC eka restart karalaa balanna eeka hariyata vaeda karanavadha kiyala.",
+    "expected": "file එක download කරලා pen drive එකට copy කරන්න. පස්සෙ PC එක restart කරලා බලන්න ඒක හරියට වැඩ කරනවද කියල.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00020",
+    "input": "karuNaakaralaa magee documents tika balalaa adu paadu thiyenavadha kiyalaa kiyanna puluvandha? heta submit karanna thiyenavaa.",
+    "expected": "කරුණාකරලා මගේ documents ටික බලලා අඩු පාඩු තියෙනවද කියලා කියන්න පුලුවන්ද? හෙට submit කරන්න තියෙනවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00021",
+    "input": "magee office jiivithaya adha bohoma busy vunaa. udhaesanama meetings kihipayak thibunaa saha eeka avasan venne late vunaa. passee reports hadhanna saha emails yavanna thibuna nisaa lunch ekath velaavata ganna baeri vunaa. eth passee kaalaya manage karalaa vaeda tika avasan karanna puluvan vunaa. vaeda avasan vunaata passe podi sathutak thibunaa mokadha adha dhavasee magee targets siyalla hariyata complete vunaa.mata sathutuyi mama gaenama.haema dhavasakma mee vagee sathutin ivara venna oonee.mama kaemathima mee vagee busy dhavas valath dhavasa avasaanaya lassanata thiyenavata.",
+    "expected": "මගේ office ජීවිතය අද බොහොම busy වුනා. උදැසනම meetings කිහිපයක් තිබුනා සහ ඒක අවසන් වෙන්නෙ late වුනා. පස්සේ reports හදන්න සහ emails යවන්න තිබුන නිසා lunch එකත් වෙලාවට ගන්න බැරි වුනා. එත් පස්සේ කාලය manage කරලා වැඩ ටික අවසන් කරන්න පුලුවන් වුනා. වැඩ අවසන් වුනාට පස්සෙ පොඩි සතුටක් තිබුනා මොකද අද දවසේ මගේ targets සියල්ල හරියට complete වුනා.මට සතුටුයි මම ගැනම.හැම දවසක්ම මේ වගේ සතුටින් ඉවර වෙන්න ඕනේ.මම කැමතිම මේ වගේ busy දවස් වලත් දවස අවසානය ලස්සනට තියෙනවට.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00022",
+    "input": "mama adha mama gaena godak hoDHAin theerun gaththaa.mama kochchara sensitive kenekdha kiyalaa mama adha dhaena gaththaa.minissunta maava kochchara ridhdhanna puluvandha kiyalath mama ee minissu ekka kochchara attach velaa innavadha kiyalath mama dhaena gaththaa. monadhee sidhdha vunath magee jivithaya issarahata yanavaa kiyalaa mama dhannavaa.ekama thaena naevathilaa innee naethuva kohoma hari issarahata yanna hitha hadhaa ganna oonee kiyala mama dhaen dhannavaa.magee jiivithee hodhama kaalaya mee vidhihata gevilaa yayi kiyalaa mama hiinekinvath hithuve naee.eeth thaamath ekama eka balaaporoththuvak magee hithee podiyata ithuru velaa thiyenavaa.mama hithana vidhihata hodhama dheeval thava issarahata thiyennee.",
+    "expected": "මම අද මම ගැන ගොඩක් හොඳින් තේරුන් ගත්තා.මම කොච්චර sensitive කෙනෙක්ද කියලා මම අද දැන ගත්තා.මිනිස්සුන්ට මාව කොච්චර රිද්දන්න පුලුවන්ද කියලත් මම ඒ මිනිස්සු එක්ක කොච්චර attach වෙලා ඉන්නවද කියලත් මම දැන ගත්තා. මොනදේ සිද්ද වුනත් මගේ ජිවිතය ඉස්සරහට යනවා කියලා මම දන්නවා.එකම තැන නැවතිලා ඉන්නේ නැතුව කොහොම හරි ඉස්සරහට යන්න හිත හදා ගන්න ඕනේ කියල මම දැන් දන්නවා.මගේ ජීවිතේ හොදම කාලය මේ විදිහට ගෙවිලා යයි කියලා මම හීනෙකින්වත් හිතුවෙ නෑ.ඒත් තාමත් එකම එක බලාපොරොත්තුවක් මගේ හිතේ පොඩියට ඉතුරු වෙලා තියෙනවා.මම හිතන විදිහට හොදම දේවල් තව ඉස්සරහට තියෙන්නේ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00023",
+    "input": "karuNaakaralaa magee documents tika poddak balalaa mata feedback ekak dhenna puluvannam godak hoDHAyi.",
+    "expected": "කරුණාකරලා මගේ documents ටික පොඩ්ඩක් බලලා මට feedback එකක් දෙන්න පුලුවන්නම් ගොඩක් හොඳයි.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00024",
+    "input": "api weekend ekee friends laa ekka movie ekak balalaa dinner aragena passe podi walk ekak yanna hithan inne.",
+    "expected": "අපි weekend එකේ friends ලා එක්ක movie එකක් බලලා dinner අරගෙන පස්සෙ පොඩි walk එකක් යන්න හිතන් ඉන්නේ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_00025",
+    "input": "mama A/L karalaa A saamarTha 3 k aragena moratuva  university ekata giyaa.magee gedhara aya godak sathutu vunaa.ee nisaa eyaalath sathutin maath sathutin.mama oyaalatath kiyannee A saamarTha 3 k aragena university yanna kiyalaa.hoDHAta vaeda tika karalaa degree eka aragena thamange life eka enjoy karalaa sathutin inna ethakota apita puluvan.university life ekee aathal eka eekata gihinma thamayi balanna puluvan vennee.ee nisaa mahansi velaa vaeda karalaa jivithaya jaya ganna.",
+    "expected": "මම A/L කරලා A සාමර්ථ 3 ක් අරගෙන මොරටුව  university එකට ගියා.මගේ ගෙදර අය ගොඩක් සතුටු වුනා.ඒ නිසා එයාලත් සතුටින් මාත් සතුටින්.මම ඔයාලටත් කියන්නේ A සාමර්ථ 3 ක් අරගෙන university යන්න කියලා.හොඳට වැඩ ටික කරලා degree එක අරගෙන තමන්ගෙ life එක enjoy කරලා සතුටින් ඉන්න එතකොට අපිට පුලුවන්.university life එකේ ආතල් එක ඒකට ගිහින්ම තමයි බලන්න පුලුවන් වෙන්නේ.ඒ නිසා මහන්සි වෙලා වැඩ කරලා ජිවිතය ජය ගන්න.",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_00026",
+    "input": "mamapansalyanavaa",
+    "expected": "මම පන්සල් යනවා.",
+    "result": "FAIL"
+  },
+  {
+    "id": "Neg_Fun_00027",
+    "input": "api heta ennee naehae.",
+    "expected": "අපි හෙට එන්නේ නැහැ.",
+    "result": "FAIL"
+  },
+  {
+    "id": "Neg_Fun_00028",
+    "input": "adoo machan mama gedhara giyaa bn.",
+    "expected": "අඩෝ මචන් මම ගෙදර ගියා බන්.",
+    "result": "FAIL"
+  },
+  {
+    "id": "Neg_Fun_00029",
+    "input": "mama ASAP gedhara yanna oonee.",
+    "expected": "මම ඉක්මනින් ගෙදර යන්න ඕනේ.",
+    "result": "FAIL"
+  },
+  {
+    "id": "Neg_Fun_00030",
+    "input": "hari hari lassanayi",
+    "expected": "හරි හරි ලස්සනයි.",
+    "result": "FAIL"
+  },
+  {
+    "id": "Neg_Fun_00031",
+    "input": "mama gedhara yanavaa namuth vahinavaa nisaa api dhaen yannee naehae.",
+    "expected": "මම ගෙදර යනවා නමුත් වහිනවා නිසා අපි දැන් යන්නේ නැහැ.",
+    "result": "FAIL"
+  },
+  {
+    "id": "Neg_Fun_00032",
+    "input": "mata bath kanna oonee.",
+    "expected": "මට බත් කන්න ඕනේ.",
+    "result": "FAIL"
+  },
+  {
+    "id": "Neg_Fun_00033",
+    "input": "oyaa bath kaeevadha?",
+    "expected": "ඔයා බත් කෑවද?",
+    "result": "FAIL"
+  },
+  {
+    "id": "Neg_Fun_00034",
+    "input": "ohu 7.30 AM kadayata yannea.",
+    "expected": "ඔහු 7.30 AM කඩයට යන්නේ.",
+    "result": "FAIL"
+  },
+  {
+    "id": "Neg_Fun_00035",
+    "input": "mama adha udheama office ekata yanna laeesthi velaa gedharin eLiyata aavaa. mama three wheel ekakin main road ekata avaa. mama ethakota dhaekkaa paarea podi balu peatiyek hitiyaa. eyaa harima bayen vagea hitiyea. iita passe mama eyaa lagata himin giyaa. eyaa mata tikak baya unaa. eeth mama eyaava himita vadaa gaththaa. mata office yanna parakku unath mama aaye eyaava mage gedarata gihin daala eyata keama dheela aayeth office ekata giyaa. havasa mama gedara yadhdhi eyaa magea kamarea nidagena hitiyaa. api dennama iita passe tikak sellam karaa.",
+    "expected": "මම අද උදේම office එකට යන්න ලෑස්ති වෙලා ගෙදරින් එළියට ආවා. මම three wheel එකකින් main road එකට ආවා. මම එතකොට දැක්කා පාරේ පොඩි බලු පැටියෙක් හිටියා. එයා හරිම බයෙන් වගේ හිටියේ. ඊට පස්සෙ මම එයා ලගට හිමින් ගියා. එයා මට ටිකක් බය වුනා. ඒත් මම එයාව හිමීට වඩා ගත්තා. මට office යන්න පරක්කු උනත් මම ආයේ එයාව මගේ ගෙදරට ගිහින් දාලා එයාට කෑම දීලා ආයෙත් office එකට ගියා. හවස මම ගෙදර යද්දි එයා මගේ කාමරේ නිදාගෙන හිටියා. අපි දෙන්නම ඊට පස්සෙ ටිකක් සෙල්ලම් කරා.",
+    "result": "FAIL"
+  }
+]  
